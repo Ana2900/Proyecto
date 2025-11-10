@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game-Over | Catálogo de Juegos</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="catalogo.styles.css"> 
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Game-Over</h1> 
+        <nav aria-label="principal">
+            <ul class="nav">
+               <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo de Juegos</a></li> 
+                <li><a href="info-juego.html">Información</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main id="catalogo">
+        <section id="lista-juegos" aria-labelledby="cat-title">
+            
+                 <section id="hero" class="hero">
+            <a href="catalogo.html" class="hero-banner-link">
+                <img src="Catalogo.banner.png" alt="Banner" class="hero-banner-img">
+            </a>
+        </section>
+            
+            <div class="controles wrapper">
+                <input id="filtro" type="search" placeholder="Buscar juego por título o etiqueta..." aria-label="Filtrar catálogo" />
+                
+                <select id="orden" aria-label="Ordenar catálogo">
+                    <option value="az">Título (A–Z)</option>
+                    <option value="za">Título (Z–A)</option>
+                    <option value="precio-asc">Precio (Menor a Mayor)</option>
+                    <option value="precio-desc">Precio (Mayor a Menor)</option>
+                </select>
+            </div>
+            
+            <ul id="lista" class="lista-juegos-grid wrapper" aria-live="polite">
+                </ul>
+        </section>
+
+        <aside id="carrito-aside" class="wrapper1" aria-labelledby="carrito-title">
+            <h2 id="carrito-title">Mi Carrito (<span id="carrito-contador">0</span>)</h2>
+            <ul id="carrito-lista">
+                </ul>
+            <div id="carrito-total">Total: ₡<span id="total-monto">0.00</span></div>
+            <button id="finalizar-compra" aria-label="Finalizar compra" disabled>Finalizar Compra</button>
+        </aside>
+        </main>
+
+    <footer class="site-footer">
+        <small>© 2025 Game-Over.</small>
+        <nav aria-label="enlaces-adicionales">
+        </nav>
+    </footer>
+
+    <script src="catalogo.script.js"></script>
+</body>
+</html>

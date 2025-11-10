@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game-Over | Información y Soporte</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="informacion.styles.css"> 
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Game-Over</h1> 
+        <nav aria-label="principal">
+            <ul class="nav">
+               <li><a href="index.html">Inicio</a></li>
+               <li><a href="catalogo.html">Catálogo de Juegos</a></li> 
+               <li><a href="info-juego.html" aria-current="page">Información</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main id="info-page" class="wrapper">
+        
+        <section class="mission-vision">
+            <h2 class="title-arcade">Nuestra Misión y Visión</h2>
+            
+            <div class="info-card">
+                <h3>¿Qué es Game-Over?</h3>
+                <p>Somos la tienda en línea especializada en videojuegos retro y modernos, enfocados en ofrecer experiencias de juego inmersivas. Nos destacamos por curar un catálogo de alta calidad y por promover la comunidad gamer en Costa Rica y la región.</p>
+            </div>
+            
+            <div class="mission-vision-grid">
+                <div class="info-card">
+                    <h3>Misión</h3>
+                    <p>Ofrecer una plataforma accesible y confiable para la compra de videojuegos, hardware y accesorios, garantizando la mejor experiencia de usuario y promoviendo la cultura del videojuego con un servicio al cliente excepcional.</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3>Visión</h3>
+                    <p>Ser la principal referencia en el mercado digital de videojuegos en Latinoamérica, reconocida por la innovación de su catálogo, la solidez de su comunidad y el compromiso con la satisfacción total de nuestros clientes.</p>
+                </div>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section class="contact-support-section">
+            <h2 class="title-arcade">Soporte y Contacto Directo</h2>
+            
+            <div class="contact-layout">
+                
+                <div class="contact-info-block info-card">
+                    <h3>Contacto y Redes</h3>
+                    
+                    <p>Si necesita asistencia inmediata, puede contactarnos por teléfono o a través de nuestras redes sociales. Nuestro equipo de soporte está disponible de Lunes a Viernes, de 8:00 a.m. a 5:00 p.m.</p>
+                    
+                    <div class="contact-details">
+                        <p><strong>Teléfono:</strong> <a href="tel:+50686827419">(+506) 8682-7419</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:soporte@game-over.com">soporte@game-over.com</a></p>
+                    </div>
+                    
+                    <ul class="social-links">
+                        <li><a href="#" class="btn btn-secondary">Facebook</a></li>
+                        <li><a href="#" class="btn btn-secondary">Twitter / X</a></li>
+                        <li><a href="https://www.instagram.com/copy_rwnd?igsh=M282aThwaHFldHNp" class="btn btn-secondary">Instagram</a></li>
+                    </ul>
+                </div>
+                
+                <div class="support-form-block info-card">
+                    <h3>Formulario de Soporte</h3>
+                    <form class="support-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo:</label>
+                            <input type="text" id="name" name="name" required placeholder="Su nombre">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico:</label>
+                            <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto:</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Seleccione un asunto</option>
+                                <option value="compra">Consulta sobre Compra</option>
+                                <option value="tecnico">Problema Técnico / Bug</option>
+                                <option value="devolucion">Devolución / Reembolso</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje:</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Describa su consulta en detalle..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <small>© 2025 Game-Over.</small>
+        <nav aria-label="enlaces-adicionales">
+        </nav>
+    </footer>
+
+</body>
+</html>
