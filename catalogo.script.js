@@ -18,7 +18,7 @@ const juegosIniciales = [
         "titulo": "Cyberpunk Runner",
         "precio": 59.99,
         "etiquetas": ["mundo abierto", "accion", "ciencia ficcion", "rpg"],
-        "portada": "Cyberpunk-runner.jpg.png",
+        "portada": "Cyberpunk-runner.png",
         "descripcion": "Un RPG masivo de mundo abierto ambientado en una metrópolis futurista distópica."
     },
     {
@@ -263,4 +263,5 @@ orden.addEventListener('change', renderCatalogo);
 window.onload = () => {
     renderCatalogo();
     renderCarrito(); 
+
 };
